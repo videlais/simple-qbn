@@ -123,7 +123,7 @@
     "@babel/preset-env": "^8.0.2",
     "@babel/preset-typescript": "^8.0.1",
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.1.0",
     "@types/node": "^26.0.1",
     "@types/uuid": "^11.0.0",
     "@typescript-eslint/eslint-plugin": "^8.62.0",
@@ -142,5 +142,20 @@
     "webpack": "^5.108.1",
     "webpack-cli": "^7.1.0"
   },
-  "type": "module"
+  "type": "module",
+  "overrides": {
+    "test-exclude": {
+      "glob": "14.0.8",
+      "minimatch": "11.0.10"
+    },
+    "@jest/reporters": {
+      "glob": "14.0.8"
+    },
+    "jest-config": {
+      "glob": "14.0.8"
+    },
+    "jest-runtime": {
+      "glob": "14.0.8"
+    }
+  }
 }
